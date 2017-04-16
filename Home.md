@@ -59,7 +59,7 @@ Android code recipies right to the point.
 
 #### [2.Use the Webview to load local asset files and html formated strings](https://github.com/blikoon/Ubufundi/wiki/Use-the-Webview-to-load-local-asset-files-and-html-formated-strings)
 
-####[3.WebView : handle web link click internaly and enable zooming](https://github.com/blikoon/Ubufundi/wiki/WebView-:-Handle-web-link-click-internaly-and-enable-zooming)
+#### [3.WebView : handle web link click internaly and enable zooming](https://github.com/blikoon/Ubufundi/wiki/WebView-:-Handle-web-link-click-internaly-and-enable-zooming)
 
 #### [4.WebView: Intercept link click events and apply your own custom logic](https://github.com/blikoon/Ubufundi/wiki/WebView:-Intercept-link-click-events-and-apply-your-own-custom-logic)
 
