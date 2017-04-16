@@ -56,3 +56,5 @@ Android code recipies right to the point.
 ## 2.Communications and Networking
 
 #### [1.Basic WebView usage](https://github.com/blikoon/Ubufundi/wiki/Basic-WebView-usage)
+
+#### [2.Use the Webview to load local asset files and html formated strings](https://github.com/blikoon/Ubufundi/wiki/Use-the-Webview-to-load-local-asset-files-and-html-formated-strings)
