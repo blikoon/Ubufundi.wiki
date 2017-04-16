@@ -11,3 +11,41 @@ Android code recipies right to the point.
 #### [4.Creting Completely custom Views](https://github.com/blikoon/Ubufundi/wiki/Creting-Completely-custom-Views)
 
 #### [5.Animating Views](https://github.com/blikoon/Ubufundi/wiki/Animating-Views)
+
+#### [6.Use ObjectAnimator to animate a View](https://github.com/blikoon/Ubufundi/wiki/Use-ObjectAnimator-to-animate-a-View)
+
+#### [7.Use AnimatorSet to chain animations](https://github.com/blikoon/Ubufundi/wiki/Use-AnimatorSet-to-chain-animations)
+
+#### [8.Animate Layout Changes](https://github.com/blikoon/Ubufundi/wiki/Animate-Layout-Changes)
+
+#### [9.Custom Layout Animations](https://github.com/blikoon/Ubufundi/wiki/Custom-Layout-Animations)
+
+#### [10.Target multiple screen sizes with your app](https://github.com/blikoon/Ubufundi/wiki/Target-multiple-screen-sizes-with-your-app)
+
+#### [11.Show text over images in appropriate colors.](https://github.com/blikoon/Ubufundi/wiki/Show-text-over-images-in-appropriate-colors.)
+
+#### [12.Use RecyclerViews to show subViews in Lists.](https://github.com/blikoon/Ubufundi/wiki/Use-RecyclerViews-to-show-subViews-in-Lists.)
+
+#### [13.Notify user of empty data sets(still RecyclerView)](https://github.com/blikoon/Ubufundi/wiki/Notify-user-of-empty-data-sets(still-RecyclerView))
+
+#### [14.Show images in ListViews using CardView and RecyclerView](https://github.com/blikoon/Ubufundi/wiki/Show-images-in-ListViews-using-CardView-and-RecyclerView)
+
+#### [15.Show Section Headers in RecyclerView](https://github.com/blikoon/Ubufundi/wiki/Show-Section-Headers-in-RecyclerView)
+
+#### [16.Create compound Views(Widgets) from standard views](https://github.com/blikoon/Ubufundi/wiki/Create-compound-Views(Widgets)-from-standard-views)
+
+#### [17.Animate activity transitions per Activity basis](https://github.com/blikoon/Ubufundi/wiki/Animate-activity-transitions-per-Activity-basis)
+
+#### [18.Animate activity for entire application](https://github.com/blikoon/Ubufundi/wiki/Animate-activity-for-entire-application)
+
+#### [19.Animate Fragment transitions with custom animations](https://github.com/blikoon/Ubufundi/wiki/Animate-Fragment-transitions-with-custom-animations)
+
+#### [20.Bundle the fragment transition animation into the fragment class](https://github.com/blikoon/Ubufundi/wiki/Bundle-the-fragment-transition-animation-into-the-fragment-class)
+
+### [21.Animate Native Fragments transitions( Not fragments from support libs)](https://github.com/blikoon/Ubufundi/wiki/Animate-Native-Fragments-transitions(-Not-fragments-from-support-libs))
+
+#### [22.Implement the Animation logic inside a native fragment subclass.](https://github.com/blikoon/Ubufundi/wiki/Implement-the-Animation-logic-inside-a-native-fragment-subclass.)
+
+#### [23.Animate fragment transactions in entire application](https://github.com/blikoon/Ubufundi/wiki/Animate-fragment-transactions-in-entire-application)
+
+#### [24.Apply visual Transformations to child views of ViewGroup](https://github.com/blikoon/Ubufundi/wiki/Apply-visual-Transformations-to-child-views-of-ViewGroup)
