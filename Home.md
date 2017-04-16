@@ -9,3 +9,5 @@ Android code recipies right to the point.
 #### [3.Create Layouts in XML and add Views at run time(in Java)](https://github.com/blikoon/Ubufundi/wiki/Create-Layouts-in-XML-and-add-Views-at-run-time(in-Java))
 
 #### [4.Creting Completely custom Views](https://github.com/blikoon/Ubufundi/wiki/Creting-Completely-custom-Views)
+
+#### [5.Animating Views](https://github.com/blikoon/Ubufundi/wiki/Animating-Views)
