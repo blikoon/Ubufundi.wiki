@@ -58,3 +58,15 @@ Android code recipies right to the point.
 #### [1.Basic WebView usage](https://github.com/blikoon/Ubufundi/wiki/Basic-WebView-usage)
 
 #### [2.Use the Webview to load local asset files and html formated strings](https://github.com/blikoon/Ubufundi/wiki/Use-the-Webview-to-load-local-asset-files-and-html-formated-strings)
+
+####[3.WebView : handle web link click internaly and enable zooming](https://github.com/blikoon/Ubufundi/wiki/WebView-:-Handle-web-link-click-internaly-and-enable-zooming)
+
+#### [4.WebView: Intercept link click events and apply your own custom logic](https://github.com/blikoon/Ubufundi/wiki/WebView:-Intercept-link-click-events-and-apply-your-own-custom-logic)
+
+#### [5.Interface between Java code and javascript code in the webview](https://github.com/blikoon/Ubufundi/wiki/Interface-between-Java-code-and-javascript-code-in-the-webview)
+
+#### [6.Use Glide to Load Images from the web](https://github.com/blikoon/Ubufundi/wiki/Use-Glide-to-Load-Images-from-the-web)
+
+#### [7.Use DownloadManager to download large files](https://github.com/blikoon/Ubufundi/wiki/Use-DownloadManager-to-download-large-files)
+
+#### [8.Use Retrofit to Handle REST Apis in your android app](https://github.com/blikoon/Ubufundi/wiki/Use-Retrofit-to-Handle-REST-Apis-in-your-android-app)
