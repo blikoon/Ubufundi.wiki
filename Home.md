@@ -42,7 +42,7 @@ Android code recipies right to the point.
 
 #### [20.Bundle the fragment transition animation into the fragment class](https://github.com/blikoon/Ubufundi/wiki/Bundle-the-fragment-transition-animation-into-the-fragment-class)
 
-### [21.Animate Native Fragments transitions( Not fragments from support libs)](https://github.com/blikoon/Ubufundi/wiki/Animate-Native-Fragments-transitions(-Not-fragments-from-support-libs))
+#### [21.Animate Native Fragments transitions( Not fragments from support libs)](https://github.com/blikoon/Ubufundi/wiki/Animate-Native-Fragments-transitions(-Not-fragments-from-support-libs))
 
 #### [22.Implement the Animation logic inside a native fragment subclass.](https://github.com/blikoon/Ubufundi/wiki/Implement-the-Animation-logic-inside-a-native-fragment-subclass.)
 
