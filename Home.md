@@ -49,3 +49,5 @@ Android code recipies right to the point.
 #### [23.Animate fragment transactions in entire application](https://github.com/blikoon/Ubufundi/wiki/Animate-fragment-transactions-in-entire-application)
 
 #### [24.Apply visual Transformations to child views of ViewGroup](https://github.com/blikoon/Ubufundi/wiki/Apply-visual-Transformations-to-child-views-of-ViewGroup)
+
+#### [A more advanced example of transforming child view of ViewGroups](https://github.com/blikoon/Ubufundi/wiki/A-more-advanced-example-of-transforming-child-view-of-ViewGroups)
