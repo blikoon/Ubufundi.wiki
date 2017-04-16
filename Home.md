@@ -53,7 +53,7 @@ Android code recipies right to the point.
 #### [25.A more advanced example of transforming child view of ViewGroups](https://github.com/blikoon/Ubufundi/wiki/A-more-advanced-example-of-transforming-child-view-of-ViewGroups)
 
 
-## 2.Communications and Networking
+## 3.Communications and Networking
 
 #### [1.Basic WebView usage](https://github.com/blikoon/Ubufundi/wiki/Basic-WebView-usage)
 
@@ -70,3 +70,12 @@ Android code recipies right to the point.
 #### [7.Use DownloadManager to download large files](https://github.com/blikoon/Ubufundi/wiki/Use-DownloadManager-to-download-large-files)
 
 #### [8.Use Retrofit to Handle REST Apis in your android app](https://github.com/blikoon/Ubufundi/wiki/Use-Retrofit-to-Handle-REST-Apis-in-your-android-app)
+
+
+## 5.Persisting Data
+
+#### [1.Design a Settings or Preference Screen for your app](https://github.com/blikoon/Ubufundi/wiki/Design-a-Settings-or-Preference-Screen-for-your-app)
+
+#### [2.Loading Default Settings and Accessing them Settings in your app](https://github.com/blikoon/Ubufundi/wiki/Loading-Default-Settings-and-accessing-them-Settings-in-your-app)
+
+#### [3.House your settings or preferences in PreferenceFragment](https://github.com/blikoon/Ubufundi/wiki/House-your-settings-or-preferences-in-PreferenceFragment)
