@@ -21,5 +21,5 @@
 ```
 * Relevant files:
   * https://github.com/blikoon/Ubufundi/blob/master/App3.1.1/app/src/main/java/com/blikoon/app311/MainActivity.java
-*Direct link to app:
+* Direct link to app:
   * https://github.com/blikoon/Ubufundi/tree/master/App3.1.1
