@@ -11,3 +11,9 @@
     if (isMoreEnabled)
     { ... }
 ```
+* Relevant files:
+  * https://github.com/blikoon/Ubufundi/blob/master/App5.1.1/app/src/main/java/com/blikoon/app51extra/MainActivity.java
+  * https://github.com/blikoon/Ubufundi/blob/master/App5.1.1/app/src/main/java/com/blikoon/app51extra/SettingsActivity.java
+  * https://github.com/blikoon/Ubufundi/blob/master/App5.1.1/app/src/main/res/xml/settings.xml
+* Direct link to app:
+  * https://github.com/blikoon/Ubufundi/tree/master/App5.1.1
