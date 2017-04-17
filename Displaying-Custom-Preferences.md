@@ -33,4 +33,10 @@ specific UI for modifying the value.
   * onGetDefaultValue()
   * onSetInitialValue()
 *This example subclasses preferenceDialog to provide a Dialog for the user to choose a color by manipulating a set of three sliders(seekbars)
+* Relevant files:
+  * https://github.com/blikoon/Ubufundi/blob/master/App5.2.0/app/src/main/res/xml/settings.xml
+  * https://github.com/blikoon/Ubufundi/blob/master/App5.2.0/app/src/main/java/com/blikoon/app520/ColorPreference.java
+  * https://github.com/blikoon/Ubufundi/blob/master/App5.2.0/app/src/main/java/com/blikoon/app520/MainActivity.java
+* Direct link to app:
+  * https://github.com/blikoon/Ubufundi/tree/master/App5.2.0
 
