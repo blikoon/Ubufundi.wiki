@@ -79,3 +79,21 @@ Android code recipies right to the point.
 #### [2.Loading Default Settings and Accessing them Settings in your app](https://github.com/blikoon/Ubufundi/wiki/Loading-Default-Settings-and-accessing-them-Settings-in-your-app)
 
 #### [3.House your settings or preferences in PreferenceFragment](https://github.com/blikoon/Ubufundi/wiki/House-your-settings-or-preferences-in-PreferenceFragment)
+
+#### [4.Displaying Custom Preferences](https://github.com/blikoon/Ubufundi/wiki/Displaying-Custom-Preferences)
+
+#### [5.Use SharedPreferences to Persist simple data](https://github.com/blikoon/Ubufundi/wiki/Use-SharedPreferences-to-Persist-simple-data)
+
+#### [6.Reading and writing files on Internal Storage](https://github.com/blikoon/Ubufundi/wiki/Reading-and-writing-files-on-Internal-storage)
+
+####[7.Reading and writing files on external storage](https://github.com/blikoon/Ubufundi/wiki/Reading-and-writing-files-on-external-storage)
+
+#### [8.Reading  from  files stored in assets folder](https://github.com/blikoon/Ubufundi/wiki/Reading-and-writing-from-files-stored-in-assets-folder)
+
+#### [9.Storing data in SQLite Database](https://github.com/blikoon/Ubufundi/wiki/Storing-data-in-SQLite-Database)
+
+#### [10.Backing up and restoring your database](https://github.com/blikoon/Ubufundi/wiki/Backing-up-and-restoring-your-database)
+
+#### [11.Share your database through ContentProviders](https://github.com/blikoon/Ubufundi/wiki/Share-your-database-through-ContentProviders)
+
+#### [12.Share your ContentProviders across apps](https://github.com/blikoon/Ubufundi/wiki/Share-your-ContentProviders-across-apps)
