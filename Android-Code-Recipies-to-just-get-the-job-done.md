@@ -1,4 +1,4 @@
-Android code recipies right to the point. 
+Looking for a Quick Recipe to perform a particular task? Just type your query in the search bar.
 
 ## 1.Layouts and Views
 
