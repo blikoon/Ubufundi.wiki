@@ -86,7 +86,7 @@ Android code recipies right to the point.
 
 #### [6.Reading and writing files on Internal Storage](https://github.com/blikoon/Ubufundi/wiki/Reading-and-writing-files-on-Internal-storage)
 
-####[7.Reading and writing files on external storage](https://github.com/blikoon/Ubufundi/wiki/Reading-and-writing-files-on-external-storage)
+#### [7.Reading and writing files on external storage](https://github.com/blikoon/Ubufundi/wiki/Reading-and-writing-files-on-external-storage)
 
 #### [8.Reading  from  files stored in assets folder](https://github.com/blikoon/Ubufundi/wiki/Reading-and-writing-from-files-stored-in-assets-folder)
 
