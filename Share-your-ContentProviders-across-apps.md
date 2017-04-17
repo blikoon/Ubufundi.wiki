@@ -67,7 +67,8 @@
 ```xml
             android:exported="true"
 ```
-otherwise external apps on some versions of android won't be able to access your settings.See http://stackoverflow.com/questions/18847302/securityexception-permission-denial-opening-provider
+otherwise external apps on some versions of android won't be able to access your settings.
+See http://stackoverflow.com/questions/18847302/securityexception-permission-denial-opening-provider
 
 * Relevant apps:
   * ProviderApp: https://github.com/blikoon/Ubufundi/tree/master/App5.10.0.Provider
