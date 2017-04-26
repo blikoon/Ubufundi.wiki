@@ -172,36 +172,36 @@ Note that the "repositories" key matches the one in the object JSON response exa
 * In this guide we use the array JSON response.Now the GSON building places are all in place. Next, we perfom the http response:
 ```java
    client = new AsyncHttpClient();
-        client.setUserAgent("RestApiTutorial");
+   client.setUserAgent("RestApiTutorial");
 
 
-        fetchButton = (Button) findViewById(R.id.fetchButton);
-        fetchButton.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                client.get(
-                        "https://api.github.com/orgs/blikoon/repos",
-                        new TextHttpResponseHandler() {
-                            @Override
-                            public void onFailure(int statusCode, Header[] headers, String responseString, Throwable throwable) {
-                                Log.d(LOGTAG,"request FAILED. ResponseString :"+ responseString + " Error : "+ throwable.getMessage());
+   fetchButton = (Button) findViewById(R.id.fetchButton);
+   fetchButton.setOnClickListener(new View.OnClickListener() {
+   @Override
+   public void onClick(View v) {
+      client.get(
+      "https://api.github.com/orgs/blikoon/repos",
+       new TextHttpResponseHandler() {
+       @Override
+       public void onFailure(int statusCode, Header[] headers, String responseString, Throwable throwable) {
+          Log.d(LOGTAG,"request FAILED. ResponseString :"+ responseString + " Error : "+ throwable.getMessage());
 
-                            }
+          }
 
-                            @Override
-                            public void onSuccess(int statusCode, Header[] headers, String responseString) {
-                                Log.d(LOGTAG,"request SUCCEEDED.");
-                                List<Repo> orgList = RepoResponse.parseJSON(responseString);
+        @Override
+        public void onSuccess(int statusCode, Header[] headers, String responseString) {
+        Log.d(LOGTAG,"request SUCCEEDED.");
+        List<Repo> orgList = RepoResponse.parseJSON(responseString);
 
-                                Log.d(LOGTAG," We got "+ orgList.size() + "Repos");
-                                for( Repo org :orgList)
-                                {
-                                    Log.d(LOGTAG, "Repo :"+ org.getFullName());
-                                }
-                            }
-                        });
-            }
-        });
+        Log.d(LOGTAG," We got "+ orgList.size() + "Repos");
+        for( Repo org :orgList)
+        {
+            Log.d(LOGTAG, "Repo :"+ org.getFullName());
+        }
+       }
+      });
+     }
+    });
 ```
 * We instantiate an AsyncHttpClient and set the user agent.Github won't respond to you if you don't specify your user agent:
 ```java
@@ -211,26 +211,26 @@ Note that the "repositories" key matches the one in the object JSON response exa
 * And call get on the client, passing in the url of the api and TextHttpResponseHandler object callback that notifies us of success or error:
 ```java
    client.get(
-                        "https://api.github.com/orgs/blikoon/repos",
-                        new TextHttpResponseHandler() {
-                            @Override
-                            public void onFailure(int statusCode, Header[] headers, String responseString, Throwable throwable) {
-                                Log.d(LOGTAG,"request FAILED. ResponseString :"+ responseString + " Error : "+ throwable.getMessage());
+      "https://api.github.com/orgs/blikoon/repos",
+      new TextHttpResponseHandler() {
+      @Override
+      public void onFailure(int statusCode, Header[] headers, String responseString, Throwable throwable) {
+      Log.d(LOGTAG,"request FAILED. ResponseString :"+ responseString + " Error : "+ throwable.getMessage());
 
-                            }
+      }
 
-                            @Override
-                            public void onSuccess(int statusCode, Header[] headers, String responseString) {
-                                Log.d(LOGTAG,"request SUCCEEDED.");
-                                List<Repo> orgList = RepoResponse.parseJSON(responseString);
+      @Override
+      public void onSuccess(int statusCode, Header[] headers, String responseString) {
+      Log.d(LOGTAG,"request SUCCEEDED.");
+      List<Repo> orgList = RepoResponse.parseJSON(responseString);
 
-                                Log.d(LOGTAG," We got "+ orgList.size() + "Repos");
-                                for( Repo org :orgList)
-                                {
-                                    Log.d(LOGTAG, "Repo :"+ org.getFullName());
-                                }
-                            }
-                        });
+      Log.d(LOGTAG," We got "+ orgList.size() + "Repos");
+      for( Repo org :orgList)
+      {
+        Log.d(LOGTAG, "Repo :"+ org.getFullName());
+      }
+    }
+   });
 ```
 * onFailure is called if something goes wrong with the request and onSuccess called when we succeed.In case of success we simply retrieve the list of Repo objects and loop through them printing the full name of each repo.
 * Relevant files :
