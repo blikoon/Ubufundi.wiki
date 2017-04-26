@@ -69,7 +69,9 @@ Looking for a Quick Recipe to perform a particular task? Just type your query in
 
 #### [7.Use DownloadManager to download large files](https://github.com/blikoon/Ubufundi/wiki/Use-DownloadManager-to-download-large-files)
 
-#### [8.Use Retrofit to Handle REST Apis in your android app](https://github.com/blikoon/Ubufundi/wiki/Use-Retrofit-to-Handle-REST-Apis-in-your-android-app)
+#### [8.Use Gson to handle Rest Apis in your App](https://github.com/blikoon/Ubufundi/wiki/Use-Gson-to-handle-Rest-Apis-in-your-App)
+
+#### [9.Use Retrofit to Handle REST Apis in your android app](https://github.com/blikoon/Ubufundi/wiki/Use-Retrofit-to-Handle-REST-Apis-in-your-android-app)
 
 
 ## 5.Persisting Data
