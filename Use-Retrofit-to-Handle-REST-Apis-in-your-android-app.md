@@ -216,6 +216,6 @@ The code loads posts data in the adapter of the RecyclerView for them to be show
   * https://github.com/blikoon/Ubufundi/blob/master/App3.6.1/app/src/main/java/com/blikoon/app361/MainActivity.java
 * Direct link to app:
   * https://github.com/blikoon/Ubufundi/tree/master/App3.6.1
-*References : 
+* References : 
   * http://jsonplaceholder.typicode.com/
 
