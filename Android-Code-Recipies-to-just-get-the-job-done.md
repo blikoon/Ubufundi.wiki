@@ -73,6 +73,8 @@ Looking for a Quick Recipe to perform a particular task? Just type your query in
 
 #### [9.Use Retrofit to Handle REST Apis in your android app](https://github.com/blikoon/Ubufundi/wiki/Use-Retrofit-to-Handle-REST-Apis-in-your-android-app)
 
+#### [10.Use Retrofit to handle Rest Apis in your App ( Github apis Retrofit Version)](https://github.com/blikoon/Ubufundi/wiki/Use-Retrofit-to-handle-Rest-Apis-in-your-App-(-Github-apis-Retrofit-Version))
+
 
 ## 5.Persisting Data
 
