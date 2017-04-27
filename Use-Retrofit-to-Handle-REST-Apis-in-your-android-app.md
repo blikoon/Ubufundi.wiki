@@ -11,7 +11,7 @@ compile 'com.android.support:appcompat-v7:25.3.1'
 compile "com.android.support:design:25.3.1"
 compile "com.android.support:recyclerview-v7:25.3.1"
 compile "com.android.support:cardview-v7:25.3.1"
-```java
+```
 * We will be fetching JSON data from [the JSONPlaceholder  service](http://jsonplaceholder.typicode.com/) and particularly the posts.And the response we will be getting is of the form : 
 ```json
 [
