@@ -245,3 +245,4 @@ Note that the "repositories" key matches the one in the object JSON response exa
   * https://github.com/codepath/android_guides/wiki/Leveraging-the-Gson-Library
   * http://www.jsonschema2pojo.org/
   * http://stackoverflow.com/questions/9598707/gson-throwing-expected-begin-object-but-was-begin-array
+* NOTE: THIS EXAMPLE CAN BE IMPROVED USING RETROFIT AS SHOWN IN : https://github.com/blikoon/Ubufundi/wiki/Use-Retrofit-to-handle-Rest-Apis-in-your-App-(-Github-apis-Retrofit-Version)
