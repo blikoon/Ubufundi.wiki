@@ -147,6 +147,21 @@ simply allows us to specify that we want to parse json and retrieve the result a
    myRepos = gson.fromJson(response, collectionType);
    return myRepos
 ```
+*Sometimes, the response from the server is a JSON object(just simple opbject).In that case your response will look something like
+```java
+   public class RepoResponse {
+    public RepoResponse()
+    {
+    }
+
+    public static PdlDetails parseJSON(String response) {
+        Gson gson = new GsonBuilder().create();
+        Repo repoResponse = gson.fromJson(response, Repo.class);
+        return repoResponse;
+    }
+
+}
+```
 * If the response is an object ,your RepoResponse class would look something like:
 ```java
    public class RepoResponse {
