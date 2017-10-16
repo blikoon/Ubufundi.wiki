@@ -154,7 +154,7 @@ simply allows us to specify that we want to parse json and retrieve the result a
     {
     }
 
-    public static PdlDetails parseJSON(String response) {
+    public static Repo parseJSON(String response) {
         Gson gson = new GsonBuilder().create();
         Repo repoResponse = gson.fromJson(response, Repo.class);
         return repoResponse;
